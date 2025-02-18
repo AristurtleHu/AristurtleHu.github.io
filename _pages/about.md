@@ -13,4 +13,4 @@ You can find my CV here: [Renyi Yang](../files/yry.pdf)
 
 B.ENG. CANDIDATE, [COMPUTER SCIENCE](https://sist.shanghaitech.edu.cn/sist_en/) | [ShanghaiTech University](https://www.shanghaitech.edu.cn/eng/)
 
-[Email]([email removed]) / [Github](https://github.com/AristurtleHu)
+[Email](mailto:[email removed]) / [Github](https://github.com/AristurtleHu)
