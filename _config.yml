@@ -24,10 +24,10 @@ author:
   # Biographic information
   avatar           : "AbstractPNGpng.png"
   name             : "Renyi Yang"
-  pronouns         : # example: "she/her"  
-  bio              : "Undergraduate Student in CS"
-  location         : "Shanghai"
-  employer         : "ShanghaiTech University"
+  pronouns         : "He/Him"  
+  bio              : "Computer Science and Technology"
+  location         : "Grenoble, France"
+  employer         : "Grenoble INP"
   uri              : # URL
   email            : "[email removed]" 
 
