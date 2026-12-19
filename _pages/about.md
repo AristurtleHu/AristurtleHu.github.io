@@ -9,9 +9,11 @@ redirect_from:
 
 I am an undergraduate student majoring in **Computer Science and Technology** at [ShanghaiTech University](https://www.shanghaitech.edu.cn/eng/), and was an exchange student at [Grenoble INP](https://phelma.grenoble-inp.fr/en).
 
-With a strong academic foundation, my research interests focus on **AI** and **Forward Deployment**.
+My work focuses on **AI systems** and **Forward Deployment** — from document intelligence pipelines and heterogeneous NPU acceleration to practical developer tools.
 
-You can find my CV here: [file](../files/cv.pdf)
+[Download CV](/files/cv.pdf) · [GitHub](https://github.com/AristurtleHu) · [LinkedIn](https://www.linkedin.com/in/renyi-yang) · [Email](mailto:[email removed])
+
+[Research](/research/) · [Coursework](/coursework/) · [Personal Projects](/personal-projects/)
 
 ## Education
 
@@ -53,8 +55,16 @@ You can find my CV here: [file](../files/cv.pdf)
 *   **Post-Moore Microelectronics and Integrated Circuit Center (PMICC)** - Research Assistant
     *   *Jul. 2025 - Present*
     *   Advisor: Prof. [Yajun Ha](https://faculty.sist.shanghaitech.edu.cn/faculty/hayj/)
-    *   Developing a high-throughput Chinese OCR pipeline for heterogeneous case files
-    *   Layout, Detection, Recognition; Watermark Removal; Acceleration
+    *   Developing a high-throughput OCR pipeline for heterogeneous case files on the **MinerU** toolchain
+    *   Built rule-based H1 heading detection, watermark removal, layout/recognition integrations, and a FastAPI service with per-task subprocess isolation
+    *   [MinerU OCR Toolchain](/posts/MinerU-OCR-Toolchain/)
+
+## Selected Projects & Open Source
+
+*   **HonorPad** — Native Rust tray app exposing HONOR MagicBook Art 14 touchpad firmware settings and edge gestures without PC Manager. [Post](/posts/HonorPad/) · [GitHub](https://github.com/AristurtleHu/HonorPad)
+*   **CC Switch** — Upstream contributions to the AI coding-agent provider manager: WSL 9P fix ([#8249](https://github.com/farion1231/cc-switch/pull/8249), merged) and VS Code MCP import ([#8250](https://github.com/farion1231/cc-switch/pull/8250)). [Post](/posts/CC-Switch/)
+*   **Acoustic network stack** — Full network stack over an acoustic link, from physical layer to DNS and HTTP. [Post](/posts/A-Go-based-acoustic-communication-system/)
+*   **Oat compiler** — OCaml compiler with type checking, dataflow analyses, and optimizations. [Post](/posts/Compiler-for-a-Simple-Language-in-OCaml/)
 
 ## Awards & Honors
 
@@ -65,6 +75,6 @@ You can find my CV here: [file](../files/cv.pdf)
 
 ## Technical Strengths
 
-*   **Programming Languages**: Go, C/C++, OCaml, Python, MATLAB, RISC-V, X86lite
-*   **Tools & Frameworks**: Git, Linux, Docker, Vim, GNU Make, CMake, PyTorch
+*   **Programming Languages**: Go, C/C++, Rust, OCaml, Python, MATLAB, RISC-V, X86lite
+*   **Tools & Frameworks**: Git, Linux, Docker, Vim, GNU Make, CMake, PyTorch, FastAPI
 *   **Other**: LaTeX, Markdown, Pi, DSH, CC-Switch
