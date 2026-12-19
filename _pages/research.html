@@ -1,0 +1,11 @@
+---
+layout: archive
+title: "Research"
+permalink: /research/
+author_profile: true
+---
+
+{% assign research = site.categories.Research | sort: "date" | reverse %}
+{% for post in research %}
+  {% include archive-single.html %}
+{% endfor %}

@@ -1,0 +1,11 @@
+---
+layout: archive
+title: "Coursework"
+permalink: /coursework/
+author_profile: true
+---
+
+{% assign coursework = site.categories.Coursework | sort: "date" | reverse %}
+{% for post in coursework %}
+  {% include archive-single.html %}
+{% endfor %}

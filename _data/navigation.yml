@@ -26,8 +26,14 @@ main:
   - title: "Collaborations"
     url: /collaborations/
 
-  - title: "Projects"
-    url: /projects/
+  - title: "Personal Projects"
+    url: /personal-projects/
+
+  - title: "Coursework"
+    url: /coursework/
+
+  - title: "Research"
+    url: /research/
 
   - title: "CV"
     url: "https://aristurtlehu.github.io/files/cv.pdf"

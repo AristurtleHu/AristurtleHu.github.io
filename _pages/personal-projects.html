@@ -1,0 +1,11 @@
+---
+layout: archive
+title: "Personal Projects"
+permalink: /personal-projects/
+author_profile: true
+---
+
+{% assign projects = site.categories.PersonalProjects | sort: "date" | reverse %}
+{% for post in projects %}
+  {% include archive-single.html %}
+{% endfor %}
