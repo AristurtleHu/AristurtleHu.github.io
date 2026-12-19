@@ -59,7 +59,7 @@
   font-weight: 600;
 
   a {
-    color: var(--global-text-color);
+    color: var(--global-heading-color, var(--global-text-color));
 
     &:hover {
       color: var(--global-link-color);
