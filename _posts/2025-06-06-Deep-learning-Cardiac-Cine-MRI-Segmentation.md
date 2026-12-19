@@ -1,8 +1,8 @@
 ---
 title: 'Deep-learning-Cardiac-Cine-MRI-Segmentation'
-date: 2025-06-01
+date: 2025-06-06
 permalink: /posts/Deep-learning-Cardiac-Cine-MRI-Segmentation/
-categories: [Projects]
+categories: [Coursework]
 github: https://github.com/XiongWenye/Deep-learning-Cardiac-Cine-MRI-Segmentation
 tags:
   - Computer Vision

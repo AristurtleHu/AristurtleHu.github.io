@@ -1,8 +1,8 @@
 ---
 title: 'Fracture-Fixation-FEA-Simulation'
-date: 2025-06-12
+date: 2025-06-15
 permalink: /posts/Fracture-Fixation-FEA-Simulation/
-categories: [Projects]
+categories: [Coursework]
 github: https://github.com/XiongWenye/Fracture-Fixation-FEA-Simulation
 tags:
   - Computational Science and Engineering
@@ -11,9 +11,36 @@ tags:
   - Python
 ---
 
-A comprehensive finite element analysis (FEA) toolkit for investigating the biomechanical behavior of bone-fixator systems during fracture healing. 
+A 2D finite element analysis toolkit for studying bone-fixator stress transfer during fracture healing. 
 
 This project models stress transfer mechanisms and analyzes how different fixator stiffnesses influence the healing process through computational simulation.
+
+<div align="center">
+    <figure>
+        <img src="/images/fea/model_simulation.jpg" alt="Bone-fixator FEA model">
+            <figcaption><em>Fig: 2D bone-fixator model with the central callus region</em></figcaption>
+    </figure>
+</div>
+
+&nbsp;
+
+<div align="center">
+    <figure>
+        <img src="/images/fea/stress_summary.png" alt="Von Mises stress distribution over healing steps">
+            <figcaption><em>Fig: Von Mises stress distribution over healing steps for the standard fixator</em></figcaption>
+    </figure>
+</div>
+
+&nbsp;
+
+<div align="center">
+    <figure>
+        <img src="/images/fea/gap_strain.png" alt="Fracture gap strain evolution">
+            <figcaption><em>Fig: Fracture gap strain evolution during healing</em></figcaption>
+    </figure>
+</div>
+
+&nbsp;
 
 ## 🎯 Project Overview
 
