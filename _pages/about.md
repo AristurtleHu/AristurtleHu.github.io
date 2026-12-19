@@ -11,10 +11,6 @@ I am an undergraduate student majoring in **Computer Science and Technology** at
 
 My work focuses on **AI systems** and **Forward Deployment** — from document intelligence pipelines and heterogeneous NPU acceleration to practical developer tools.
 
-[Download CV](/files/cv.pdf) · [GitHub](https://github.com/AristurtleHu) · [LinkedIn](https://www.linkedin.com/in/renyi-yang) · [Email](mailto:[email removed])
-
-[Research](/research/) · [Coursework](/coursework/) · [Personal Projects](/personal-projects/)
-
 ## Education
 
 *   **ShanghaiTech University** (Sep. 2023 - Present)
