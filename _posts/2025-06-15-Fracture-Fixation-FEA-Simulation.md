@@ -22,8 +22,6 @@ This project models stress transfer mechanisms and analyzes how different fixato
     </figure>
 </div>
 
-&nbsp;
-
 <div align="center">
     <figure>
         <img src="/images/fea/stress_summary.png" alt="Von Mises stress distribution over healing steps">
@@ -31,16 +29,12 @@ This project models stress transfer mechanisms and analyzes how different fixato
     </figure>
 </div>
 
-&nbsp;
-
 <div align="center">
     <figure>
         <img src="/images/fea/gap_strain.png" alt="Fracture gap strain evolution">
             <figcaption><em>Fig: Fracture gap strain evolution during healing</em></figcaption>
     </figure>
 </div>
-
-&nbsp;
 
 ## 🎯 Project Overview
 

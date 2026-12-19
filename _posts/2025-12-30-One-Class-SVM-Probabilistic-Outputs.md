@@ -23,8 +23,6 @@ One-Class SVMs are standard tools for anomaly detection, but their outputs are r
     </figure>
 </div>
 
-&nbsp;
-
 ## Background
 
 Platt scaling does not transfer cleanly to the one-class setting. If pseudo-labels are defined by the OC-SVM prediction itself, the labels are a deterministic function of the decision value and maximum-likelihood sigmoid fitting degenerates toward a step function. The one-class tail geometry also does not generally follow a logistic shape, so probability mappings must be designed specifically for OC-SVM score distributions.
@@ -45,8 +43,6 @@ Both mappings use the boundary constraint `P(inlier | f = 0) = 0.5` and preserve
     </figure>
 </div>
 
-&nbsp;
-
 ## Extensions
 
 - **Hybrid** — interpolates Binning and Gamma to balance local adaptivity and global smoothness.
@@ -61,8 +57,6 @@ Binning, Gamma, Hybrid, and Robust Gamma are monotone transformations of the dec
             <figcaption><em>Fig: Probability surfaces for Hybrid, Robust Gamma Scaling, and NS-Stack</em></figcaption>
     </figure>
 </div>
-
-&nbsp;
 
 ## Evaluation
 

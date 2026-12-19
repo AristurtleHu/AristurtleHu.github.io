@@ -22,16 +22,12 @@ Built during the internship at Shanghai Azimuth Data Technology.
     </figure>
 </div>
 
-&nbsp;
-
 <div align="center">
     <figure>
         <img src="/images/intern/azimuth/ephemeris.png" alt="Ephemeris table">
             <figcaption><em>Fig: Live ephemeris table</em></figcaption>
     </figure>
 </div>
-
-&nbsp;
 
 ## Overview
 

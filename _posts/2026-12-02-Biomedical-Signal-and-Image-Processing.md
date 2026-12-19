@@ -53,16 +53,12 @@ The course projects are in separate posts: [Spinal-Tissue-Classification](/posts
     </figure>
 </div>
 
-&nbsp;
-
 <div align="center">
     <figure>
         <img src="/images/biomedical/thyroid_denoising.png" alt="Thyroid ultrasound denoising comparison">
             <figcaption><em>Fig: Thyroid ultrasound denoising comparison for case01 with ENL, boundary CNR, and β metrics (HW2 Q3)</em></figcaption>
     </figure>
 </div>
-
-&nbsp;
 
 <div align="center">
     <figure>
@@ -71,16 +67,12 @@ The course projects are in separate posts: [Spinal-Tissue-Classification](/posts
     </figure>
 </div>
 
-&nbsp;
-
 <div align="center">
     <figure>
         <img src="/images/biomedical/lakes_chan_vese.png" alt="Chan-Vese contour evolution on the Great Lakes image">
             <figcaption><em>Fig: Chan–Vese contour evolution on the Great Lakes image with joint-envelope initialization and μ = 0.10 (HW3 Q2)</em></figcaption>
     </figure>
 </div>
-
-&nbsp;
 
 <div align="center">
     <figure>

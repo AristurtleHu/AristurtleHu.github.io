@@ -23,16 +23,12 @@ Developed during the internship at Shanghai Azimuth Data Technology.
     </figure>
 </div>
 
-&nbsp;
-
 <div align="center">
     <figure>
         <img src="/images/intern/azimuth/detail.png" alt="GNSS module detail view">
             <figcaption><em>Fig: Per-module detail view with sky plot, PVT, observations, satellite status, and position deviation</em></figcaption>
     </figure>
 </div>
-
-&nbsp;
 
 ## Overview
 

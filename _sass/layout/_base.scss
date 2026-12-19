@@ -31,7 +31,7 @@ body {
 }
 
 h1, h2, h3, h4, h5, h6 {
-  margin: 2em 0 0.5em;
+  margin: 1.6em 0 0.5em;
   line-height: 1.25;
   font-family: $header-font-family;
   font-weight: 600;
@@ -206,12 +206,12 @@ figure {
   -webkit-box-align: start;
           align-items: flex-start;
   flex-wrap: wrap;
-  margin: 2em 0;
+  margin: 1.5em 0;
 
   img,
   iframe,
   .fluid-width-video-wrapper {
-    margin-bottom: 1em;
+    margin-bottom: 0.65em;
   }
 
   img {
@@ -256,7 +256,8 @@ figure {
 /* Figure captions */
 
 figcaption {
-  margin-bottom: 0.5em;
+  margin-bottom: 0;
+  line-height: 1.5;
   color: var(--global-fig-caption-color);
   font-family: $caption-font-family;
   font-size: $type-size-6;

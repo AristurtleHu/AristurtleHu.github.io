@@ -31,8 +31,6 @@ The pipeline combines interpretable statistical rules, classical classifiers, an
     </figure>
 </div>
 
-&nbsp;
-
 ## Feature Extraction
 
 A Daubechies-4 (db4) discrete wavelet transform at decomposition level 5 splits each signal into six sub-bands. Six statistics per sub-band (mean, variance, median, kurtosis, RMS, skewness) give a 36-dimensional feature vector per signal. Features from the finest detail bands (cD1/cD2) carry most of the discriminative information.
@@ -52,8 +50,6 @@ A shallow decision tree maps statistical features to tissue classes through expl
     </figure>
 </div>
 
-&nbsp;
-
 ### Task 2 — Classical Machine Learning
 
 Several classifiers are compared under the same sample-level, subject-disjoint folds. An SVM with `C = 100` performs best, reaching **0.9506 ± 0.0207** cross-validation sample-level accuracy and **95.2%** on the test set after retraining.
@@ -64,8 +60,6 @@ Several classifiers are compared under the same sample-level, subject-disjoint f
             <figcaption><em>Fig: SVM confusion matrix on the test set (Task 2)</em></figcaption>
     </figure>
 </div>
-
-&nbsp;
 
 ### Task 3 — Vision Transformer
 

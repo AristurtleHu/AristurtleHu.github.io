@@ -50,8 +50,6 @@ Instruction screens
     </figure>
 </div>
 
-&nbsp;
-
 ## Diffusion Decision Modeling
 
 Two model structures were compared for each condition:
@@ -67,8 +65,6 @@ Target-present trials favor Model A, while target-absent trials favor Model B. N
             <figcaption><em>Fig: Mean reaction time and accuracy across the two experiments</em></figcaption>
     </figure>
 </div>
-
-&nbsp;
 
 ## Code Structure
 

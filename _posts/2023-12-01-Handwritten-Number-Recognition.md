@@ -23,8 +23,6 @@ A camera captures handwritten digits, OpenCV preprocesses the image, a KNN class
     </figure>
 </div>
 
-&nbsp;
-
 ## Training Data and Classifier
 
 Training uses <code>DigitsLib/digits.png</code>, a 50×100 grid of 20×20 handwritten digit images (5,000 samples total). The image is converted to grayscale, split with <code>np.hsplit</code>/<code>np.vsplit</code>, flattened to 400-dimensional vectors, and labeled by row (each five rows contain the same digit). An OpenCV <code>KNearest</code> classifier is trained on the data; testing uses the right half of each row (2,500 samples) with <code>k = 3</code>, reporting accuracy over the test set.
@@ -35,8 +33,6 @@ Training uses <code>DigitsLib/digits.png</code>, a 50×100 grid of 20×20 handwr
             <figcaption><em>Fig: Training digit samples arranged by class</em></figcaption>
     </figure>
 </div>
-
-&nbsp;
 
 ## Recognition Pipeline
 

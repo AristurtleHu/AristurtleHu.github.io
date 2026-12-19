@@ -32,8 +32,6 @@ A comprehensive collection of hands-on projects in image processing, implemented
     </figure>
 </div>
 
-&nbsp;
-
 ## Session Details
 
 ### BE 1 — Thresholding and Mathematical Morphology

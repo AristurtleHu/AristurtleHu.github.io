@@ -19,9 +19,6 @@ Dynamic MRI Reconstruction
     </figure>
 </div>
 
-&nbsp;
-
-
 This is a repository for the project "Deep Learning for Dynamic MRI Reconstruction" as part of the course BME1312 Artificial Intelligence in Biomedical Imaging at ShanghaiTech University. The project focuses on using deep learning techniques to reconstruct dynamic MRI images from undersampled data.
 
 This project uses deep learning to reconstruct high-quality dynamic MRI images from undersampled data. We propose a deep-learning-based denoising framework combining two independent UNet modules and a 3D ResNet to explore the temporal correlation.
@@ -32,7 +29,6 @@ We generate variable density undersampling patterns with acceleration factor 5 a
 
 Our dataset cine. npz is a fully sampled cardiac cine MR image with the size of [nsamples, nt, nx, ny]
 where nsamples is the number of samples, nt is the number of frames, nx and ny are the dimensions of the image. 
-
 
 2. Install the required packages:
 ```bash

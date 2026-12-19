@@ -23,8 +23,6 @@ Thyroid ultrasound image analysis covering gland segmentation and nodule detecti
     </figure>
 </div>
 
-&nbsp;
-
 ## Task 1 — Gland Segmentation
 
 - **Traditional pipeline:** Gaussian smoothing, fixed foreground and border background seeds, random-walker segmentation (`beta = 5000`), morphological opening/closing, small-component removal, and hole filling.
@@ -48,8 +46,6 @@ A frozen ViT-B/16 encoder extracts CLS, mean-patch, and max-patch tokens to form
     </figure>
 </div>
 
-&nbsp;
-
 | Split | ROI source | AUROC | Sensitivity | Specificity | Accuracy |
 | --- | --- | ---: | ---: | ---: | ---: |
 | Development OOF | reference | 0.876 | 0.720 | 0.857 | 0.826 |
@@ -69,8 +65,6 @@ An ImageNet-pretrained ResNet-18 trained with horizontal-flip and affine augment
             <figcaption><em>Fig: ViT linear probe and ResNet-18 predictions on representative cases</em></figcaption>
     </figure>
 </div>
-
-&nbsp;
 
 | Setting | ViT linear probe | ResNet-18 |
 | --- | ---: | ---: |
