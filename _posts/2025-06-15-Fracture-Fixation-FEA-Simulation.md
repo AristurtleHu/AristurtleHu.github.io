@@ -15,27 +15,6 @@ A 2D finite element analysis toolkit for studying bone-fixator stress transfer d
 
 This project models stress transfer mechanisms and analyzes how different fixator stiffnesses influence the healing process through computational simulation.
 
-<div align="center">
-    <figure>
-        <img src="/images/fea/model_simulation.jpg" alt="Bone-fixator FEA model">
-            <figcaption><em>Fig: 2D bone-fixator model with the central callus region</em></figcaption>
-    </figure>
-</div>
-
-<div align="center">
-    <figure>
-        <img src="/images/fea/stress_summary.png" alt="Von Mises stress distribution over healing steps">
-            <figcaption><em>Fig: Von Mises stress distribution over healing steps for the standard fixator</em></figcaption>
-    </figure>
-</div>
-
-<div align="center">
-    <figure>
-        <img src="/images/fea/gap_strain.png" alt="Fracture gap strain evolution">
-            <figcaption><em>Fig: Fracture gap strain evolution during healing</em></figcaption>
-    </figure>
-</div>
-
 ## 🎯 Project Overview
 
 This project leverages 2D finite element analysis to explore the critical biomechanical phenomenon of "stress transfer" during the bone fracture healing process. The simulation models:
@@ -44,6 +23,13 @@ This project leverages 2D finite element analysis to explore the critical biomec
 -   **Stress Redistribution:** Analyzing how mechanical stresses are distributed among the bone, fixator, and developing callus tissues.
 -   **Fracture Gap Strain Evolution:** Tracking changes in strain within the fracture gap under various fixator rigidities.
 -   **Parametric Studies:** Conducting comparative analyses using flexible, standard, and rigid fixator configurations.
+
+<div align="center">
+    <figure>
+        <img src="/images/fea/model_simulation.jpg" alt="Bone-fixator FEA model">
+            <figcaption><em>Fig: 2D bone-fixator model with the central callus region</em></figcaption>
+    </figure>
+</div>
 
 ## 🏗️ Project Structure
 
@@ -141,11 +127,25 @@ The simulation outputs provide insights into:
 -   **High Fixator Stiffness (Rigid Fixator):** Tends to bear a larger portion of the mechanical load, leading to increased stress within the fixator itself and potentially reducing the mechanical stimulus (stress) experienced by the bone. This is known as stress shielding.
 -   **Low Fixator Stiffness (Flexible Fixator):** Allows for more load sharing with the bone and callus, resulting in a more uniform stress distribution. This can promote better bone loading, which is often considered beneficial for healing.
 
+<div align="center">
+    <figure>
+        <img src="/images/fea/stress_summary.png" alt="Von Mises stress distribution over healing steps">
+            <figcaption><em>Fig: Von Mises stress distribution over healing steps for the standard fixator</em></figcaption>
+    </figure>
+</div>
+
 ### Gap Strain Evolution
 
 -   **Initial Phase:** The fracture gap typically experiences high strain levels at the beginning of the healing process when the callus is soft.
 -   **Healing Progression:** As the callus matures and stiffens, the strain in the fracture gap gradually reduces.
 -   **Final Strain Levels:** The magnitude of strain at the end of the simulation can be an indicator of the mechanical stability achieved and potentially correlates with healing success. Interfragmentary strain theory suggests optimal ranges of strain for different stages of healing.
+
+<div align="center">
+    <figure>
+        <img src="/images/fea/gap_strain.png" alt="Fracture gap strain evolution">
+            <figcaption><em>Fig: Fracture gap strain evolution during healing</em></figcaption>
+    </figure>
+</div>
 
 ## 📚 Documentation
 

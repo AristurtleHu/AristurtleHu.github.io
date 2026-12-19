@@ -32,26 +32,18 @@ The course projects are in separate posts: [Spinal-Tissue-Classification](/posts
 - **Time–frequency analysis:** two 60 MHz signals analyzed with time-domain plots, single-sided FFT spectra, STFT spectrograms at short and long windows, and continuous Morlet wavelet transforms to study the time–frequency resolution trade-off.
 - **Ultrasound classification:** classroom ultrasound recordings of three materials (acrylic, sandpaper, kitchen paper; 896 samples at 26.5216 MHz) classified from signal features and decision rules, with 45 reference recordings and withheld Stage 1/Stage 2 sets.
 
-### HW2 — Enhancement, Super-Resolution, and Denoising
-
-- **Gray-level enhancement:** gamma correction, percentile contrast stretching, and global histogram equalization on a lunar image, compared with mean, RMS contrast, central span, saturation, occupied levels, and entropy.
-- **Interpolation and blending:** nearest-neighbor and bilinear upsampling of a 128×128 image to 512×512, with a derived optimal blending weight minimizing MSE.
-- **Thyroid ultrasound denoising:** Gaussian, bilateral, and SRAD filtering compared using ENL, boundary CNR, and boundary β metrics on three cases.
-
-### HW3 — Segmentation
-
-- **Edge-based segmentation:** a deterministic Canny pipeline on the sea-star image over nine parameter combinations, evaluated with region Dice and boundary F1 (BF score).
-- **Active contours:** two-phase Chan–Vese on the Great Lakes image across four initializations and three contour-length weights.
-- **Thyroid ultrasound segmentation:** 20 labeled images split into five subject-disjoint folds, with fold pipelines combined by majority vote for four held-out images.
-
-## Selected Figures
-
 <div align="center">
     <figure>
         <img src="/images/biomedical/ultrasound_features.png" alt="Classroom ultrasound recording features">
             <figcaption><em>Fig: Classroom ultrasound recording classification — reference class distributions and decision plane (HW1 Q3)</em></figcaption>
     </figure>
 </div>
+
+### HW2 — Enhancement, Super-Resolution, and Denoising
+
+- **Gray-level enhancement:** gamma correction, percentile contrast stretching, and global histogram equalization on a lunar image, compared with mean, RMS contrast, central span, saturation, occupied levels, and entropy.
+- **Interpolation and blending:** nearest-neighbor and bilinear upsampling of a 128×128 image to 512×512, with a derived optimal blending weight minimizing MSE.
+- **Thyroid ultrasound denoising:** Gaussian, bilateral, and SRAD filtering compared using ENL, boundary CNR, and boundary β metrics on three cases.
 
 <div align="center">
     <figure>
@@ -60,6 +52,14 @@ The course projects are in separate posts: [Spinal-Tissue-Classification](/posts
     </figure>
 </div>
 
+### HW3 — Segmentation
+
+- **Edge-based segmentation:** a deterministic Canny pipeline on the sea-star image over nine parameter combinations, evaluated with region Dice and boundary F1 (BF score).
+- **Active contours:** two-phase Chan–Vese on the Great Lakes image across four initializations and three contour-length weights.
+- **Thyroid ultrasound segmentation:** 20 labeled images split into five subject-disjoint folds, with fold pipelines combined by majority vote for four held-out images.
+
+**Sea-star edge-based segmentation:**
+
 <div align="center">
     <figure>
         <img src="/images/biomedical/seastar_segmentation.png" alt="Sea-star edge-based segmentation pipeline">
@@ -67,12 +67,16 @@ The course projects are in separate posts: [Spinal-Tissue-Classification](/posts
     </figure>
 </div>
 
+**Chan–Vese active contours on the Great Lakes:**
+
 <div align="center">
     <figure>
         <img src="/images/biomedical/lakes_chan_vese.png" alt="Chan-Vese contour evolution on the Great Lakes image">
             <figcaption><em>Fig: Chan–Vese contour evolution on the Great Lakes image with joint-envelope initialization and μ = 0.10 (HW3 Q2)</em></figcaption>
     </figure>
 </div>
+
+**Five-fold ensemble thyroid ultrasound segmentation:**
 
 <div align="center">
     <figure>

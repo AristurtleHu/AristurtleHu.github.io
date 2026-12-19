@@ -23,13 +23,6 @@ Developed during the internship at Shanghai Azimuth Data Technology.
     </figure>
 </div>
 
-<div align="center">
-    <figure>
-        <img src="/images/intern/azimuth/detail.png" alt="GNSS module detail view">
-            <figcaption><em>Fig: Per-module detail view with sky plot, PVT, observations, satellite status, and position deviation</em></figcaption>
-    </figure>
-</div>
-
 ## Overview
 
 The client connects automatically to attached GNSS modules and keeps a separate serial worker per COM port feeding a shared device manager and protocol processor. Each module gets its own dashboard tile and a detail page with live charts, while the data model collects satellite visibility, observations, PVT fixes, and receiver status in one place.
@@ -41,6 +34,13 @@ The client connects automatically to attached GNSS modules and keeps a separate 
 - **Per-module views:** sky plot, PVT summary, raw observation values, satellite status, and position-deviation scatter plots powered by PySide6 and pyqtgraph.
 - **Baseline setup:** set a reference latitude and longitude from the module detail page for deviation plots.
 - **Data logging and export:** choose message types to log per module ID and date under `logs/<module>/<date>/`, save all charts as PNG snapshots, and copy complete module logs to a chosen folder.
+
+<div align="center">
+    <figure>
+        <img src="/images/intern/azimuth/detail.png" alt="GNSS module detail view">
+            <figcaption><em>Fig: Per-module detail view with sky plot, PVT, observations, satellite status, and position deviation</em></figcaption>
+    </figure>
+</div>
 
 ## Architecture
 

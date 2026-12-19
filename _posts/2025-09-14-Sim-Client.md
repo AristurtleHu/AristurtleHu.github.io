@@ -22,13 +22,6 @@ Built during the internship at Shanghai Azimuth Data Technology.
     </figure>
 </div>
 
-<div align="center">
-    <figure>
-        <img src="/images/intern/azimuth/ephemeris.png" alt="Ephemeris table">
-            <figcaption><em>Fig: Live ephemeris table</em></figcaption>
-    </figure>
-</div>
-
 ## Overview
 
 The simulator client connects to a GNSS constellation simulator over the local network and lets the user define satellite trajectories, send simulation tasks, and inspect the resulting messages. The interface is split into a control panel for task setup and a monitoring panel for live status, NMEA output, sky plot, and ephemeris data.
@@ -45,6 +38,13 @@ The simulator client connects to a GNSS constellation simulator over the local n
 - **Sky plot:** visualize satellite azimuth and elevation in real time.
 - **Ephemeris table:** structured display of the detailed navigation data received from the simulator.
 - **Configuration persistence:** settings are saved on exit and restored on the next launch.
+
+<div align="center">
+    <figure>
+        <img src="/images/intern/azimuth/ephemeris.png" alt="Ephemeris table">
+            <figcaption><em>Fig: Live ephemeris table</em></figcaption>
+    </figure>
+</div>
 
 ## Architecture
 
