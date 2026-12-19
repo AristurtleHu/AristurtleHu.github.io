@@ -133,6 +133,8 @@ tt, code, kbd, samp, pre {
 
 pre {
   overflow-x: auto; /* add scrollbars to wide code blocks*/
+  max-width: 100%;
+  -webkit-overflow-scrolling: touch;
 }
 
 a > code,
@@ -145,10 +147,11 @@ td > code {
   padding-bottom: 0.1rem;
   font-size: $type-size-6;
   background: var(--global-code-background-color);
-  border: 1px solid var(--global-thead-color);
+  border: 1px solid var(--global-code-border-color, var(--global-thead-color));
   border-radius: $border-radius;
   box-shadow: $box-shadow;
   color: var(--global-code-text-color);
+  overflow-wrap: anywhere;
 
   &:before, &:after {
     letter-spacing: -0.2em;
