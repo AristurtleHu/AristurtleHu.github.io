@@ -7,36 +7,40 @@ div.highlighter-rouge, figure.highlight {
   max-width: 100%;
   box-sizing: border-box;
   overflow: hidden;
-  margin-bottom: 1em;
-  padding: 1em;
+  margin: 1.4rem 0;
+  padding: 1rem 1.15rem;
   border: 1px solid var(--global-code-border-color, var(--global-border-color));
   border-radius: $border-radius;
   background-color: var(--global-code-background-color);
-  box-shadow: $box-shadow;
-  font-size: $type-size-4;
-
-  &:before {
-    position: absolute;
-    top: 0;
-    right: 0;
-    padding: 0.5em;
-    background-color: var(--global-code-icon-background-color, #3d4349);
-    color: var(--global-code-icon-color, #c9d1d9);
-    content: "\f121";
-    font-family: "Font Awesome 6 Free" !important;
-    font-size: $type-size-6;
-    line-height: 1;
-    text-transform: none;
-    speak: none;
-  }
+  box-shadow: none;
+  font-size: 0.875em;
+  line-height: 1.65;
 
   .highlight {
     max-width: 100%;
     margin: 0;
     font-family: $monospace;
-    font-size: $type-size-6;
-    line-height: 1.8;
+    font-size: 1em;
+    line-height: inherit;
     color: var(--syntax-text, var(--global-code-text-color));
+  }
+
+  pre {
+    margin: 0;
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: thin;
+    scrollbar-color: var(--global-border-color) transparent;
+  }
+
+  pre::-webkit-scrollbar {
+    height: 8px;
+  }
+
+  pre::-webkit-scrollbar-thumb {
+    background: var(--global-border-color);
+    border-radius: 4px;
   }
 }
 

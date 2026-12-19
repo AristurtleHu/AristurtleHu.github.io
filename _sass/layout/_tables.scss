@@ -3,12 +3,15 @@
    ========================================================================== */
 
 table {
-  margin-bottom: 1em;
   width: 100%;
+  margin: 1.5em 0;
   font-family: $global-font-family;
-  font-size: $type-size-6;
-  border-collapse: collapse;
+  font-size: 0.875em;
+  border-collapse: separate;
+  border-spacing: 0;
   border: 1px solid var(--global-border-color);
+  border-radius: $border-radius;
+  overflow: hidden;
 
   & + table {
     margin-top: 1em;
@@ -16,23 +19,42 @@ table {
 }
 
 thead {
-  background-color: var(--global-border-color);
+  background-color: var(--global-surface-color, var(--global-border-color));
   border-bottom: 1px solid var(--global-border-color);
 }
 
 th {
-  padding: 0.5em;
-  font-weight: bold;
+  padding: 0.65em 0.8em;
+  font-weight: 600;
   text-align: left;
-  border-right: 1px solid var(--global-border-color);
+  border: 0;
+  border-bottom: 1px solid var(--global-border-color);
 }
 
 td {
-  padding: 0.5em;
+  padding: 0.65em 0.8em;
+  border: 0;
   border-bottom: 1px solid var(--global-border-color);
-  border-right: 1px solid var(--global-border-color);
+  vertical-align: middle;
+}
+
+tr:last-child td {
+  border-bottom: 0;
+}
+
+tbody tr:hover {
+  background-color: var(--global-surface-color, transparent);
 }
 
 tr, td, th {
   vertical-align: middle;
+}
+
+@media (max-width: 600px) {
+  table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
 }
