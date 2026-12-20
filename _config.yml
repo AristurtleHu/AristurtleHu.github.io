@@ -137,7 +137,7 @@ facebook:
   app_id                 :
   publisher              :
 og_image                 : og-image.png   # Social media default site image (lives in /images/)
-og_description           : "Renyi Yang — CS student at ShanghaiTech building AI systems, OCR pipelines, and forward deployment."  # Social media default site image description
+og_description           : "Computer Science student building AI systems and working on forward deployment."  # Social media default site image description
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:

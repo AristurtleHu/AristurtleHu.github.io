@@ -2,7 +2,7 @@
 permalink: /
 title: "Renyi Yang"
 seo_title: "Renyi Yang — Computer Science, AI & Forward Deployment"
-description: "Renyi Yang is a Computer Science undergraduate at ShanghaiTech working on AI systems, document OCR pipelines, NPU acceleration, and forward deployment."
+description: "Renyi Yang is a Computer Science student working on AI systems, acceleration, and forward deployment."
 author_profile: true
 redirect_from: 
   - /about/

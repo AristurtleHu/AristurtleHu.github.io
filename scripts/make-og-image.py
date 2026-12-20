@@ -71,7 +71,7 @@ def main():
     d.text((x, 280), "Computer Science · AI · Forward Deployment", font=f_tag, fill=LINK)
 
     # Topic pills
-    pills = ["AI Systems", "OCR Pipelines", "NPU Acceleration"]
+    pills = ["AI", "Systems", "Acceleration"]
     px, py = x, 380
     for p_ in pills:
         tw = d.textlength(p_, font=f_pill)
