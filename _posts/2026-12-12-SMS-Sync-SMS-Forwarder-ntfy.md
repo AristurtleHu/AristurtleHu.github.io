@@ -53,7 +53,12 @@ SMS Forwarder's Webhook sender has a URL, method, headers, and a **message templ
 - Message template (JSON):
 
 ```json
-{"topic":"<your-topic>","message":"[msg]","priority":3,"tags":["incoming_envelope"]}
+{
+  "topic": "<your-topic>",
+  "message": "[msg]",
+  "priority": 3,
+  "tags": ["incoming_envelope"]
+}
 ```
 
 SMS Forwarder replaces placeholders inside the template: `[msg]` is the SMS body, `[from]` is the sender, `[device_mark]` is the device name, and `[receive_time]` is the timestamp. If you want a multi-line message, use `\n` inside the JSON string (a raw line break makes the JSON invalid). Add an `Authorization: Bearer tk_...` header row if you use a self-hosted ntfy with authentication.
@@ -71,7 +76,13 @@ The JSON fields are ntfy message parameters:
 A useful variant if you want to tell which phone received the SMS (add `title`, and include `[from]`):
 
 ```json
-{"topic":"<your-topic>","title":"SMS from Phone A","message":"[from]: [msg]","priority":3,"tags":["incoming_envelope"]}
+{
+  "topic": "<your-topic>",
+  "title": "SMS from Phone A",
+  "message": "[from]: [msg]",
+  "priority": 3,
+  "tags": ["incoming_envelope"]
+}
 ```
 
 Enable the rule on both phones (use a different `title` on phone B so you can tell which phone received the message), and install/subscribe both phones to the same topic in the ntfy app.
