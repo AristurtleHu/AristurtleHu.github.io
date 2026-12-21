@@ -32,6 +32,9 @@ main:
   - title: "Coursework"
     url: /coursework/
 
+  - title: "Blog"
+    url: /blog/
+
   - title: "Research"
     url: /research/
 
