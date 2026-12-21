@@ -145,13 +145,14 @@ figcaption > code,
 li > code,
 p > code,
 td > code {
-  padding: 0.15em 0.4em;
-  font-size: 0.875em;
+  margin: 0;
+  padding: 0.2em 0.4em;
+  font-size: 0.85em;
   background: var(--global-code-inline-background-color, var(--global-code-background-color));
-  border: 1px solid var(--global-code-border-color, var(--global-thead-color));
-  border-radius: 5px;
+  border: 0;
+  border-radius: 6px;
   box-shadow: none;
-  color: var(--global-code-text-color);
+  color: inherit;
   // Keep a code chip as one unbroken inline unit when it fits, so a short
   // multi-word span like `0 1 * * *` does not split across two lines. It only
   // wraps internally when the chip itself is wider than the available line.
