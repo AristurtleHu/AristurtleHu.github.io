@@ -12,9 +12,9 @@ tags:
   - Automation
 ---
 
-Daily Telegram group summaries delivered to Saved Messages. It runs on GitHub Actions, so no server or always-on computer is needed.
+Daily Telegram group summaries delivered to Saved Messages.
 
-Code and full documentation: **[AristurtleHu/TelegramBot-Public](https://github.com/AristurtleHu/TelegramBot-Public)**. Below is the short version of how to set it up.
+It runs on GitHub Actions, so no server or always-on computer is needed. Code and full documentation: **[AristurtleHu/TelegramBot-Public](https://github.com/AristurtleHu/TelegramBot-Public)**. Below is the short version of how to set it up.
 
 ## What It Does
 
