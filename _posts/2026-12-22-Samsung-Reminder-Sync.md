@@ -21,17 +21,21 @@ Code and full documentation: **[AristurtleHu/Samsung-Reminder-Sync](https://gith
 - `export.mjs` uses the credential already held by Samsung Internet for its signed calendar extension to fetch reminders from Samsung Cloud, then writes `out/reminders.json`, `out/reminders.raw.json`, and an importable `out/samsung-reminders.ics`
 - `sync-to-gcal.mjs` mirrors those reminders into a dedicated Google calendar (`Todo` by default): creates new events, updates changed ones, deletes events whose reminder disappeared, and skips unchanged ones using a local state file
 - Completed reminders get a `✓ ` prefix and are shown in grey; checklists and notes go into the event description; recurring reminders carry an `RRULE`
-- Uses a dedicated Chrome profile and browser session cookies, so no OAuth client / GCP project setup is needed
+- Uses a dedicated Chrome profile and browser session cookies instead of an OAuth client; a Google Calendar API key is read from `GOOGLE_API_KEY`
 
 ## Requirements
 
 - **Windows** with Node.js 22+ (no `npm install` needed; only built-in modules)
 - **Samsung Internet for Windows**, signed in to the Samsung account that has your reminders
 - **Google Chrome**, plus a one-time Google login in the script's dedicated profile
+- A **Google Calendar API key** (enable the Google Calendar API in Google Cloud and pass it via `GOOGLE_API_KEY`, or `--api-key`)
 
 ## Quick Start
 
 ```bash
+# 0. Provide the Google Calendar API key once per shell (PowerShell: $env:GOOGLE_API_KEY = "...")
+export GOOGLE_API_KEY="your-key"
+
 # 1. One-time Google login (use the dedicated Chrome window and tick "remember this device")
 node sync-to-gcal.mjs --login
 
