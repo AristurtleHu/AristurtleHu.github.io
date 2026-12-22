@@ -12,7 +12,7 @@ tags:
   - Windows
 ---
 
-Two small Node scripts that export Samsung Reminders and incrementally sync them into a Google Calendar named `Todo`, with zero npm dependencies.
+Sync Samsung Reminders to Google Calendar with two dependency-free Node scripts.
 
 Code and full documentation: **[AristurtleHu/Samsung-Reminder-Sync](https://github.com/AristurtleHu/Samsung-Reminder-Sync)**. This is the short version of how to use it.
 
@@ -20,7 +20,7 @@ Code and full documentation: **[AristurtleHu/Samsung-Reminder-Sync](https://gith
 
 - `export.mjs` uses the credential already held by Samsung Internet for its signed calendar extension to fetch reminders from Samsung Cloud, then writes `out/reminders.json`, `out/reminders.raw.json`, and an importable `out/samsung-reminders.ics`
 - `sync-to-gcal.mjs` mirrors those reminders into a dedicated Google calendar (`Todo` by default): creates new events, updates changed ones, deletes events whose reminder disappeared, and skips unchanged ones using a local state file
-- Completed or recurring reminders get a `✓ ` prefix; completed events are grey; checklists and notes go into the event description; recurring reminders carry an `RRULE`
+- Completed reminders get a `✓ ` prefix and are shown in grey; checklists and notes go into the event description; recurring reminders carry an `RRULE`
 - Uses a dedicated Chrome profile and browser session cookies, so no OAuth client / GCP project setup is needed
 
 ## Requirements

@@ -10,7 +10,7 @@ tags:
   - Automation
 ---
 
-Forwarding incoming SMS from two Android phones into one shared ntfy topic so both phones see every message — and how to do it without turning ntfy into an open relay.
+Two-phone SMS mirroring with SMS Forwarder and ntfy.
 
 Android does not let a third-party app write into the system SMS database unless it is the default SMS app, and carriers do not sync SMS between phones. True two-phone SMS inbox sync is therefore not something a normal app can do. The practical workaround is notification mirroring: both phones forward every incoming SMS to a shared push channel, and both phones subscribe to that channel. The original SMS stays on the phone that received it, while the content shows up on both.
 

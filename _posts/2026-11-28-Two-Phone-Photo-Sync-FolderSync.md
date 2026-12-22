@@ -10,7 +10,7 @@ tags:
   - Photo Sync
 ---
 
-How to keep the camera roll of two Android phones in sync using OneDrive as the hub and FolderSync as the two-way sync engine.
+Keeping two Android camera rolls in sync with FolderSync and OneDrive.
 
 OneDrive's camera upload only backs up. It uploads photos from a phone to the cloud, but it does not mirror changes back to another phone: deleting a photo on phone A leaves it on phone B, and there is no real-time "three-device" sync between two phones and OneDrive. FolderSync solves that by treating OneDrive as a normal folder pair with two-way sync and deletion propagation.
 

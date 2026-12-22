@@ -12,7 +12,7 @@ tags:
   - Automation
 ---
 
-A small bot that summarizes your Telegram groups once a day and delivers the digest to Saved Messages. It runs on GitHub Actions, so no server or always-on computer is needed.
+Daily Telegram group summaries delivered to Saved Messages. It runs on GitHub Actions, so no server or always-on computer is needed.
 
 Code and full documentation: **[AristurtleHu/TelegramBot-Public](https://github.com/AristurtleHu/TelegramBot-Public)**. Below is the short version of how to set it up.
 
