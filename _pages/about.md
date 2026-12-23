@@ -20,7 +20,7 @@ My work focuses on **AI systems** and **Forward Deployment** — from document i
     *   GPA: 3.84/4.0 - Major GPA: 4.0/4.0
 *   **Grenoble INP** (Jan. 2026 - Jun. 2026)
     *   Exchange Student in Signal Image Processing Methods and Applications
-    *   Master-level (M1) courses - the only English-taught track (Bachelor's courses are in French)
+    *   Master-level courses - the only English-taught track (Bachelor's courses are in French)
 
 ## Internships
 
