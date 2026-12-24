@@ -68,7 +68,7 @@ author:
   steam            : # Username
   telegram         : # URL
   tumblr           : # Username
-  twitter          : "mr_renyi" # Username for X / Twitter
+  # twitter        : "mr_renyi" # Username for X / Twitter (commented out: hidden from homepage)
   vine             : # Username
   weibo            : # Username
   wikipedia        : # Username
