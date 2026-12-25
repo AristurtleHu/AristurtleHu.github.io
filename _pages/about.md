@@ -1,7 +1,6 @@
 ---
 permalink: /
-title: "Renyi Yang"
-hide_title: true
+title: "AI Systems & Forward Deployment"
 seo_title: "Renyi Yang — Computer Science, AI & Forward Deployment"
 description: "Renyi Yang is a Computer Science student working on AI systems, acceleration, and forward deployment."
 author_profile: true
@@ -9,8 +8,6 @@ redirect_from:
   - /about/
   - /about.html
 ---
-
-## About
 
 I am an undergraduate student majoring in **Computer Science and Technology** at [ShanghaiTech University](https://www.shanghaitech.edu.cn/eng/), and was an exchange student at [Grenoble INP](https://phelma.grenoble-inp.fr/en).
 
