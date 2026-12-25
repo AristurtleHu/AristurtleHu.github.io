@@ -1,6 +1,7 @@
 ---
 permalink: /
 title: "Renyi Yang"
+hide_title: true
 seo_title: "Renyi Yang — Computer Science, AI & Forward Deployment"
 description: "Renyi Yang is a Computer Science student working on AI systems, acceleration, and forward deployment."
 author_profile: true
