@@ -57,6 +57,12 @@
     border-bottom: 1px solid var(--global-border-color);
   }
 
+  @include breakpoint($large) {
+    > h2:first-child {
+      margin-top: calc(1.8em - 2rem);
+    }
+  }
+
   h3 {
     margin-top: 1.5em;
   }
