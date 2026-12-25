@@ -155,6 +155,50 @@
   }
 }
 
+@media screen and (max-width: 924px) {
+  .sidebar > div[itemscope] {
+    display: flex;
+    align-items: flex-start;
+  }
+
+  .author__avatar {
+    display: block;
+    flex: 0 0 36px;
+  }
+
+  .author__content {
+    display: flex;
+    flex: 1 1 auto;
+    flex-wrap: wrap;
+    align-items: baseline;
+    min-width: 0;
+  }
+
+  .author__name {
+    flex: 0 0 100%;
+  }
+
+  .author__bio {
+    order: 1;
+
+    &::after {
+      content: " · ";
+    }
+  }
+
+  .author__pronouns {
+    order: 2;
+  }
+
+  .author__urls-wrapper {
+    display: block;
+    flex: 0 0 auto;
+    align-self: center;
+    margin-left: auto;
+    text-align: right;
+  }
+}
+
 .author__urls-wrapper {
   position: relative;
   display: table-cell;
