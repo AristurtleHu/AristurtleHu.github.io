@@ -182,12 +182,13 @@
     order: 1;
 
     &::after {
-      content: " · ";
+      content: " ·";
     }
   }
 
   .author__pronouns {
     order: 2;
+    margin-left: 0.35em;
   }
 
   .author__urls-wrapper {
