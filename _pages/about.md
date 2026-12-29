@@ -59,8 +59,8 @@ My work focuses on **AI systems** and **Forward Deployment** — from document i
 
 ## Selected Projects & Open Source
 
-*   **[HonorPad](/posts/HonorPad/)** — Native Rust tray app exposing HONOR MagicBook Art 14 touchpad firmware settings and edge gestures without PC Manager.
-*   **[CC Switch](/posts/CC-Switch/)** — Upstream contributions to the AI coding-agent provider manager: WSL 9P fix ([#8249](https://github.com/farion1231/cc-switch/pull/8249), merged) and VS Code MCP import ([#8250](https://github.com/farion1231/cc-switch/pull/8250)).
+*   **[Paseo](/posts/Paseo/)** — Upstream contributions to the open-source multi-agent orchestration environment, spanning Markdown file-link handling, Windows process lifecycle, and verification.
+*   **[CC Switch](/posts/CC-Switch/)** — Upstream contributions to the AI coding-agent provider manager, spanning cross-platform config, editor/MCP integration, and app management.
 *   **[Acoustic network stack](/posts/A-Go-based-acoustic-communication-system/)** — Full network stack over an acoustic link, from physical layer to DNS and HTTP.
 *   **[Oat compiler](/posts/Compiler-for-a-Simple-Language-in-OCaml/)** — OCaml compiler with type checking, dataflow analyses, and optimizations.
 
